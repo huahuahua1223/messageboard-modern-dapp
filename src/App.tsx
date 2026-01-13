@@ -7,7 +7,7 @@ import MessageList from "./components/MessageList";
 import ContractInfo from "./components/ContractInfo";
 
 export default function App() {
-  const { toasts, removeToast, success, error } = useToast();
+  const { toasts, removeToast, error } = useToast();
 
   return (
     <div className="min-h-screen bg-linear-to-br from-blue-50 to-indigo-100">
